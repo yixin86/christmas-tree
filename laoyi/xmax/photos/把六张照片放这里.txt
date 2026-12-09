@@ -1,0 +1,9 @@
+把你的六张照片放在这个文件夹中，并按下面的名字命名：
+photo1.jpg
+photo2.jpg
+photo3.jpg
+photo4.jpg
+photo5.jpg
+photo6.jpg
+
+建议使用 JPG 格式。文件名和扩展名必须完全一致。
